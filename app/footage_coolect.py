@@ -23,5 +23,5 @@ for file_name in filenames:
     costs_seq = load_file["costs_seq"]
     ellites_trj = load_file["ellites_trj"]
     env = ReachPoseEnv(config=config, reward_dict=reward_dict, render_mode="human", key_pose_dict=key_body_final_pos)
- 
-    trajectory_player(env, action_seq)
+
+    trajectory_player(env, action_seq,flying_camera=False)
